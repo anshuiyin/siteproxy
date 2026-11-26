@@ -10395,7 +10395,8 @@ var _0x27494d = async (_0x47a871, _0x5378ef, _0x1b634c = {}) => {
                             _0x550fdb[_0x3f2ee0(0xbb5)],
                             _0x3f2ee0(0x1cd),
                             _0x550fdb[_0x3f2ee0(0x697)],
-                            _0x3f2ee0(0x3b2)
+                            _0x3f2ee0(0x3b2),
+                            'content-security-policy'
                         ]), _0x1914c5 = _0x191cab['has'](_0x550fdb[_0x3f2ee0(0x5c1)]);
                     _0x191cab[_0x3f2ee0(0xa52)]((_0xa89d15, _0x5108b9) => {
                         const _0x3f2828 = _0x3f2ee0;
@@ -10853,11 +10854,9 @@ console[_0x1ff630(0xaf7)](_0x1ff630(0x8d3), _0x37ea13()), console['log'](_0x1ff6
     console['log'](_0x2eca8a['TtjVM']), globalThis[_0x51d2f6(0x928)] = _0x16c0c0[_0x51d2f6(0x928)], globalThis[_0x51d2f6(0x373)] = _0x16c0c0[_0x51d2f6(0x373)] || _0x2eca8a['pDqiw'], _0x4b8fc1['use']('*', async (_0x8a692e, _0x38f613) => {
         const _0x3b4907 = _0x51d2f6;
         if (_0x8a692e[_0x3b4907(0x557)][_0x3b4907(0x370)][_0x3b4907(0x6d9)](_0x2eca8a[_0x3b4907(0x915)]))
-            return _0x8a692e[_0x3b4907(0x827)](_0x4f393b, {
-                'headers': {
-                    'Content-Type': _0x2eca8a[_0x3b4907(0x8f1)],
-                    'Cache-Control': 'no-cache,\x20no-store,\x20must-revalidate'
-                }
+            return _0x8a692e[_0x3b4907(0x827)](_0x4f393b, 0xc8, {
+                'Content-Type': _0x2eca8a[_0x3b4907(0x8f1)],
+                'Cache-Control': 'no-cache,\x20no-store,\x20must-revalidate'
             });
         await _0x2eca8a[_0x3b4907(0xa25)](_0x38f613);
     }), _0x4b8fc1[_0x51d2f6(0x4aa)]('*', async (_0x5ed810, _0x5a4852) => {
